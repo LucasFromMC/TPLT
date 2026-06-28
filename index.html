@@ -4,8 +4,23 @@
   <meta charset="UTF-8">
   <title>Welcome to my OS</title>
   <style>
+
+    /* window fr */
+      .os-window { /* everything is adjustable */
+        width: 512px;
+        height: auto;  
+        border: 2px solid white; /* up to liking btw*/
+        margin: 20px auto;
+        padding: 15px;
+        /* Global Frosted Glass Effect for ALL windows */
+        background-color: rgba(0, 0, 0, 0.55); /* Translucent black lets the blur shine through */
+        backdrop-filter: blur(20px);           /* Blurs Gargantua wallpaper */
+        -webkit-backdrop-filter: blur(20px);   /* Safari support */
+      }
+
+      
     /* Style in overall */
-    body {
+    .body {
       background-color: #1a1a1a;
       color: white;
       font-family: sans-serif;
@@ -38,7 +53,7 @@
     /* Paragraphs or just text overall */
     .intro-text {
       text-align: center;
-      color: White;
+      color: white;
       font-size: 20px;
       font-weight: bold;
     }
@@ -87,34 +102,58 @@
     .not-started { color: red; }
   </style>
 </head>
-<body>
+<body class="body" style="background-image: url('https://external-preview.redd.it/gargantua-interstellar-5208x2083-v0-sTQFD7Tfr8pzoYO_WEpSZgALVL_CUXRmpWnZNhaWKV8.jpg?auto=webp&s=f1758359231f3474cf30d05fc09e2a6b311d7bc2'); background-size: cover; background-repeat: no-repeat; background-attachment: fixed;">
 
-  <h1 class="main-title">Welcome to my OS</h1>
+<script>
+
+function updateTime() {
+
+    var currentTime = new Date() .toLocaleString ();
+
+    var timeText= document.querySelector("#timeElement");
+
+    timeText.innerHTML = currentTime;
+
+}
+
+setInterval(updateTime, 1000);
+
+</script>
+
+
+<div class="os-window" style="margin: 5px; width: 99%; background-color: transparent; backdrop-filter: blur(50px); -webkit-backdrop-filter: blur(50px); display: flex; justify-content: space-between; align-items: center; font-size: 20px; font-weight: bold; color: rgba(240, 210, 13, 0.939);">
+  <p style="margin-left: 16px;">RocketOS</p>
+  <p id="timeElement" style="margin-right: 16px; font-size: 20px; text-align: right; font-weight: bold; color: rgba(240, 210, 13, 0.939);"></p>
+</div>
+
+
+<div class="os-window">
+  <h1 class="main-title">TimeDiversionOS</h1>
   <br>
-  
   <h2 class="subtitle">Quick on:</h2>
-  
   <p class="intro-text">
-    My name is Lucas (but I'd rather get called Ruukasu) and I'm a chess enthusiast, space enjoyer and future Aerospace Engineer for the great ESA.
+    My name is Lucas (nicknames I have is Ruukasu, Lucca) and I'm a chess enthusiast, space enjoyer and future Aerospace Engineer for the great ESA.
   </p>
-  
   <p class="center-block">
     <img src="https://i.pinimg.com/736x/c3/81/94/c3819407f057217bf9a9c36f4b9d45f5.jpg" width="235" alt="Space Shuttle Launch" />
   </p>
+</div>
+
+<br>
   
-  <br>
+<p class="links-bar">
+  <span>
+    <a href="https://ratings.fide.com/profile/538005280" style="color: lime;">Chess Profile</a>
+  </span>
+  <span>
+    <a href="https://open.spotify.com/playlist/7Iqd3iqByOSe9guhAoBIw8?si=e47dc49cdec8484a&pt=f9739cfe2734321fbeea0440aac5b4e0" style="color: Red;">Study OST</a>
+  </span>
+</p>
   
-  <p class="links-bar">
-    <span>
-      <a href="https://ratings.fide.com/profile/538005280" style="color: lime;">Chess Profile</a>
-    </span>
-    <span>
-      <a href="https://open.spotify.com/playlist/7Iqd3iqByOSe9guhAoBIw8?si=e47dc49cdec8484a&pt=f9739cfe2734321fbeea0440aac5b4e0" style="color: Red;">Study OST</a>
-    </span>
-  </p>
+<br>
   
-  <br>
-  
+<div class="os-window" style="width: 70%; min-height: 550px;">
+
   <h1 class="section-title">More about me:</h1>
   
   <p class="bio-text">
@@ -122,11 +161,9 @@
     |My name is <u>Lucas</u>, I'm a 15 year old born in Brazil and currently living in Portugal.<br>
     |As a chess player I have played inumerous tournaments back in my state and am looking forward to continue<br>
     |my chess skills here in Portugal.
-    I'm a multilingual, this means that, I speak Portuguese, English and Spanish,<br>  
+    I'm a multilingual, this means that, I speak Portuguese, English and Spanish,<br> 
     |currently, I'm evolving to speak Japanese, but I look forward to speak seven languages in the future.
   </p>
-  
-  <br>
   
   <span class="lang-header">Languages being:</span>
   <ul>
@@ -138,6 +175,10 @@
     <li> German - <span class="lang-level not-started">Haven't started</span> </li>
     <li> Russian - <span class="lang-level not-started">Haven't started</span> </li>
   </ul>
+
+  <br style="clear: both;">
+  
+</div>
 
 </body>
 </html>
