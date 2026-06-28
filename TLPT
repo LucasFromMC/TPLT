@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome to my OS</title>
+  <style>
+    /* Style in overall */
+    body {
+      background-color: #1a1a1a;
+      color: white;
+      font-family: sans-serif;
+    }
+
+    /* Titles and stuff for writers or smth */
+    .main-title {
+      text-align: center;
+      color: Red;
+      font-size: 45px;
+      font-weight: bold;
+      text-decoration: underline;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: Blue;
+      font-size: 32px;
+      font-weight: bold;
+      text-decoration: underline;
+    }
+
+    .section-title {
+      text-align: left;
+      color: white;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    /* Paragraphs or just text overall */
+    .intro-text {
+      text-align: center;
+      color: White;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .center-block {
+      text-align: center;
+    }
+
+    /* Cool looking bar */
+    .links-bar {
+      text-align: center;
+      background-color: Blue;
+      padding: 10px;
+    }
+
+    .links-bar span {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    /* Bio section */
+    .bio-text {
+      font-size: 18px;
+    }
+
+    .bio-img {
+      float: left;
+      margin-right: 15px; /* Replaces hspace="15" */
+    }
+
+    /* Language List */
+    .lang-header {
+      font-size: 24px;
+    }
+
+    .lang-level {
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .native { color: yellow; }
+    .c2 { color: Blue; }
+    .b2 { color: blue; }
+    .n5 { color: green; }
+    .a1 { color: red; }
+    .not-started { color: red; }
+  </style>
+</head>
+<body>
+
+  <h1 class="main-title">Welcome to my OS</h1>
+  <br>
+  
+  <h2 class="subtitle">Quick on:</h2>
+  
+  <p class="intro-text">
+    My name is Lucas (but I'd rather get called Ruukasu) and I'm a chess enthusiast, space enjoyer and future Aerospace Engineer for the great ESA.
+  </p>
+  
+  <p class="center-block">
+    <img src="https://i.pinimg.com/736x/c3/81/94/c3819407f057217bf9a9c36f4b9d45f5.jpg" width="235" alt="Space Shuttle Launch" />
+  </p>
+  
+  <br>
+  
+  <p class="links-bar">
+    <span>
+      <a href="https://ratings.fide.com/profile/538005280" style="color: lime;">Chess Profile</a>
+    </span>
+    <span>
+      <a href="https://open.spotify.com/playlist/7Iqd3iqByOSe9guhAoBIw8?si=e47dc49cdec8484a&pt=f9739cfe2734321fbeea0440aac5b4e0" style="color: Red;">Study OST</a>
+    </span>
+  </p>
+  
+  <br>
+  
+  <h1 class="section-title">More about me:</h1>
+  
+  <p class="bio-text">
+    <img src="https://cdn.discordapp.com/attachments/1434311935817552059/1520784554221375498/IMG_20260609_101522_301.jpg?ex=6a42747c&is=6a4122fc&hm=e4951cccc5cc2bfcc1882da15feadec8e75d32462922947387060973206eaf78&" width="300" alt="Lucas" class="bio-img">
+    |My name is <u>Lucas</u>, I'm a 15 year old born in Brazil and currently living in Portugal.<br>
+    |As a chess player I have played inumerous tournaments back in my state and am looking forward to continue<br>
+    |my chess skills here in Portugal.
+    I'm a multilingual, this means that, I speak Portuguese, English and Spanish,<br>  
+    |currently, I'm evolving to speak Japanese, but I look forward to speak seven languages in the future.
+  </p>
+  
+  <br>
+  
+  <span class="lang-header">Languages being:</span>
+  <ul>
+    <li> Portuguese - <span class="lang-level native">NATIVE</span> </li>
+    <li> English - <span class="lang-level c2">C2</span> </li>
+    <li> Spanish - <span class="lang-level b2">B2 ~ C1</span> </li>
+    <li> Japanese - <span class="lang-level n5">N5</span> </li>
+    <li> French - <span class="lang-level a1">A1</span> </li>
+    <li> German - <span class="lang-level not-started">Haven't started</span> </li>
+    <li> Russian - <span class="lang-level not-started">Haven't started</span> </li>
+  </ul>
+
+</body>
+</html>
